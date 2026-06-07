@@ -1,0 +1,37 @@
+# email-hub configuration
+
+imap:
+  host: 152.67.97.15
+  port: 11143
+  user: openclaw
+  password: ${stalwart/openclaw}
+  tls: true
+
+llm:
+  provider: deepseek
+  model: deepseek-v4-flash
+  api_key: ${deepseek/api_key}
+  base_url: https://api.deepseek.com/v1
+  max_body_chars: 2000
+
+telegram:
+  bot_token: ${telegram/email-digest-bot}
+  chat_id: "8241902980"
+
+digest:
+  time: "10:50"
+  timezone: Australia/Sydney
+  channel: telegram
+
+rules:
+  - sender: "*@bank.com"
+    urgency: critical
+  - sender: "*@paypal.com"
+    urgency: critical
+  - sender: "*@company.com"
+    urgency: high
+  - subject_contains: "unsubscribe"
+    category: newsletter
+    urgency: low
+
+db_path: ./data/email-hub.db

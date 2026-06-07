@@ -1,7 +1,7 @@
 # AGENTS.md — email-hub
 
 ## Overview
-<one line: what this project does + tech stack>
+email-hub — TypeScript/Node email management application
 
 ## Commands
 - Install: `npm install`

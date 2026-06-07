@@ -3,13 +3,25 @@ dist/
 *.tsbuildinfo
 .env
 .env.local
-/tmp/
 
-# Playwright artifacts (baselines are tracked, these are not)
+# Data and databases
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Logs
+*.log
+
+# Playwright artifacts
 test-results/
 playwright-report/
 blob-report/
+
+# Claude local config
 CLAUDE.local.md
 .claude/settings.local.json
-# User config overrides (personal, not shared)
-~/.claude/config/
+
+# OS
+.DS_Store
+Thumbs.db
