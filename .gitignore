@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.env.local
+/tmp/
+
+# Playwright artifacts (baselines are tracked, these are not)
+test-results/
+playwright-report/
+blob-report/
+CLAUDE.local.md
+.claude/settings.local.json
+# User config overrides (personal, not shared)
+~/.claude/config/
